@@ -6,7 +6,7 @@
     <title>Privacy Policy - ArgueResolver</title>
     <meta
       name="description"
-      content="ArgueResolver Privacy Policy - Learn how we protect your privacy and handle your data."
+      content="ArgueResolver Privacy Policy - what data leaves your device, which AI providers process it, and how to delete it."
     />
 
     <!-- Favicon -->
@@ -53,137 +53,204 @@
         <div class="privacy-header">
           <a href="index.html" class="back-link">← Back to ArgueResolver</a>
           <h1>Privacy Policy</h1>
-          <p class="last-updated">Last updated: January 7, 2025</p>
+          <p class="last-updated">Last updated: July 28, 2026</p>
         </div>
 
         <div class="privacy-body">
           <h2>Introduction</h2>
           <p>
-            ArgueResolver ("we," "our," or "us") is committed to protecting your
-            privacy. This Privacy Policy explains how we collect, use, disclose,
-            and safeguard your information when you use our mobile application
-            for AI-powered conflict resolution and mediation.
+            ArgueResolver ("we," "our," or "us") helps you understand a
+            disagreement by recording a conversation, turning it into text, and
+            analyzing it with AI. Because that requires sending your recording
+            to services outside your device, this policy explains in plain
+            language exactly what leaves your phone, who processes it, how long
+            we keep it, and how you can delete it.
           </p>
 
           <h2>Information We Collect</h2>
 
           <h3>Personal Information:</h3>
           <p>
-            We do not collect any personally identifiable information such as
-            your name, email address, or phone number.
+            ArgueResolver has no sign-up and no user accounts. We never ask for
+            or collect your name, email address, phone number, contacts,
+            photos, or precise location.
           </p>
 
-          <h3>Conflict Data and Conversations:</h3>
+          <h3>Device Identifier:</h3>
           <p>
-            ArgueResolver processes your conflict descriptions and conversations locally on your device. 
-            We do not upload, store, or transmit your personal conflicts, arguments, or sensitive 
-            information to our servers or any third-party services. All mediation and resolution 
-            processing happens entirely on your device.
+            When the app first runs it generates a random identifier (a UUID)
+            that is stored in your device's Keychain. It lets our server return
+            your analyses to your device and restore your subscription. It is
+            not derived from your Apple ID, your phone number, or any
+            advertising identifier, and it is not shared with the AI providers
+            described below.
           </p>
 
-          <h3>Resolution History:</h3>
+          <h3>Recordings and Transcripts:</h3>
           <p>
-            Your conflict resolution history, including past arguments, solutions, 
-            and agreement tracking are stored locally on your device. This data 
-            is not transmitted to our servers or shared with third parties.
+            When you record or import a conversation, the audio file is uploaded
+            to our server so it can be transcribed and analyzed. The resulting
+            transcript, the AI analysis, and any messages you send to the in-app
+            AI chat are stored in our database so your past disputes remain
+            available in the app. This content may include personal details if
+            you or the other person mention them while speaking.
           </p>
 
-          <h3>Usage Data:</h3>
+          <h3>Usage and Diagnostics:</h3>
           <p>
-            We do not collect analytics data or usage statistics. ArgueResolver
-            operates entirely offline on your device to ensure complete privacy.
+            We collect app usage events (such as which features are opened),
+            app version, device model, operating system version, approximate
+            country derived from your IP address, and crash reports. We use this
+            to fix bugs and understand which features people use. Your
+            recordings, transcripts, and analyses are never included in this
+            data.
           </p>
 
-          <h3>Local Storage:</h3>
+          <h2>AI Processing and Third-Party AI Providers</h2>
           <p>
-            The app stores your preferences locally on your device, including:
+            ArgueResolver does not run AI models on your device. Analysis is
+            performed by two third-party AI providers, which our server calls on
+            your behalf:
           </p>
           <ul>
-            <li>Conflict resolution history and agreements</li>
-            <li>App settings and preferences</li>
-            <li>Mediation techniques and communication styles</li>
-            <li>Resolution templates and saved solutions</li>
-            <li>Progress tracking and relationship insights</li>
+            <li>
+              A <strong>speech-to-text provider</strong> (United States)
+              receives the <strong>audio recording</strong> you chose to record
+              or import, and returns a written transcript with the speakers
+              separated.
+            </li>
+            <li>
+              A <strong>large language model provider</strong> (currently
+              <strong>OpenAI</strong>, United States) receives the
+              <strong>text transcript</strong> of that recording and any message
+              you type into the AI chat, and returns the analysis, summary, and
+              suggested resolution steps.
+            </li>
+          </ul>
+          <p>
+            No name, email address, phone number, account identifier, or
+            advertising identifier is attached to what we send them. Both
+            providers process this content as our processors under their API
+            terms, which do not permit using API content to train their models.
+          </p>
+
+          <h2>Other Services We Use</h2>
+          <ul>
+            <li>
+              <strong>Our own server and database</strong> (hosted in the EU) —
+              stores your transcripts, analyses, chat history, device
+              identifier, and notification token.
+            </li>
+            <li>
+              <strong>PostHog</strong> (EU) — product analytics and crash
+              reporting, as described under "Usage and Diagnostics."
+            </li>
+            <li>
+              <strong>RevenueCat</strong> — manages subscription status and
+              purchase restoration.
+            </li>
+            <li>
+              <strong>Apple (Search Ads attribution)</strong> and
+              <strong>TikTok</strong> — measure which advertising campaign led
+              to an install. Your advertising identifier is shared with them
+              only if you allow tracking when asked; declining does not limit
+              any feature of the app.
+            </li>
+            <li>
+              <strong>Apple Push Notification service</strong> (via Expo) —
+              delivers the notification telling you an analysis is ready.
+            </li>
+          </ul>
+
+          <h2>What We Never Do</h2>
+          <ul>
+            <li>We never sell or trade your data.</li>
+            <li>
+              We never send your recordings, transcripts, or analyses to
+              advertising or analytics services.
+            </li>
+            <li>We never use your recordings to train AI models.</li>
+            <li>
+              We never collect your name, email, phone number, contacts,
+              photos, or precise location.
+            </li>
           </ul>
 
           <h2>How We Use Your Information</h2>
-          <p>We use locally stored information to:</p>
           <ul>
-            <li>Provide AI-powered mediation and conflict resolution services</li>
-            <li>Maintain your personal resolution history and agreements</li>
-            <li>Track progress and improvement in conflict resolution</li>
-            <li>Organize and categorize your resolution strategies</li>
-            <li>Provide insights and recommendations for better communication</li>
-            <li>Remember your app preferences and mediation settings</li>
+            <li>Transcribe and analyze the conversations you record</li>
+            <li>Show your past disputes, transcripts, and analyses in the app</li>
+            <li>Answer your questions in the in-app AI chat</li>
+            <li>Notify you when an analysis is ready</li>
+            <li>Manage your subscription</li>
+            <li>Fix crashes and improve the app</li>
+            <li>Measure the effectiveness of our advertising</li>
           </ul>
 
           <h2>Data Sharing and Disclosure</h2>
           <p>
-            We do not sell, trade, or otherwise transfer your information to
-            third parties. Your conflict data and personal conversations remain on your device.
-          </p>
-          <p>
-            We may disclose information if required by law or to protect our
-            rights, property, or safety.
+            Apart from the providers listed above, which process data on our
+            behalf so the app can work, we do not sell, trade, or otherwise
+            transfer your information to third parties. We may disclose
+            information if required by law or to protect our rights, property,
+            or safety.
           </p>
 
           <h2>Data Security</h2>
           <p>
-            Your conflict data and personal conversations remain on your device. We do not
-            transmit or store any personal conflict information externally. While we take steps to
-            protect your information, no method of electronic storage is 100%
-            secure.
+            Data is transmitted over encrypted HTTPS connections, and our
+            database connection is encrypted. While we take reasonable steps to
+            protect your information, no method of transmission or electronic
+            storage is 100% secure.
           </p>
 
-          <h2>Data Retention</h2>
+          <h2>Data Retention and Deletion</h2>
           <p>
-            Your resolution data and app preferences are stored locally and remain 
-            there until you delete the app or reset your settings. We do not retain 
-            any personal data or conflict information on our servers.
+            Your disputes remain available until you delete them.
+            <strong>
+              Deleting a dispute in the app deletes its recording, transcript,
+              analysis, and chat history from our server.
+            </strong>
+            Deleting the app removes the local copies stored on your device. If
+            you would like everything associated with your device identifier
+            erased, contact us at the address below and we will remove it.
           </p>
+
+          <h2>App Permissions</h2>
+          <ul>
+            <li>
+              <strong>Microphone</strong> — used only while you are actively
+              recording a dispute, including when the screen is off. Recording
+              starts only when you tap the record button.
+            </li>
+            <li>
+              <strong>Speech recognition</strong> — used to turn your recordings
+              into text.
+            </li>
+            <li>
+              <strong>Tracking</strong> — if you allow it, used solely to
+              measure which advertising campaign led to an install.
+            </li>
+          </ul>
 
           <h2>Children's Privacy</h2>
           <p>
-            Our app is suitable for all ages. We do not knowingly collect
-            personal information from children under 13. If you are a parent or
-            guardian and believe your child has provided us with personal
-            information, please contact us.
+            Our app is not directed at children under 13, and we do not
+            knowingly collect information from them. If you are a parent or
+            guardian and believe your child has provided us with information,
+            please contact us and we will delete it.
           </p>
-
-          <h2>Third-Party Services</h2>
-          <p>
-            ArgueResolver does not use any third-party analytics, crash reporting
-            services, or cloud storage services. All processing is done locally
-            on your device to ensure complete privacy.
-          </p>
-
-          <h2>AI Mediation Technology</h2>
-          <p>
-            Our AI mediation technology uses on-device machine learning models
-            to provide conflict resolution suggestions. No personal conflict data or 
-            conversations are sent to external servers for processing.
-          </p>
-
-          <h2>App Store Compliance</h2>
-          <p>
-            ArgueResolver complies with both Apple's App Store and Google Play
-            Store guidelines and privacy requirements:
-          </p>
-          <ul>
-            <li>No tracking or analytics collection</li>
-            <li>No data sharing with third parties</li>
-            <li>Local-only data processing</li>
-            <li>Transparent privacy practices</li>
-            <li>Cross-platform consistency</li>
-          </ul>
 
           <h2>Your Rights</h2>
           <p>You have the right to:</p>
           <ul>
-            <li>Access your data (stored locally on your device)</li>
-            <li>Delete your data (by uninstalling the app)</li>
+            <li>Access the disputes and analyses stored for your device</li>
+            <li>
+              Delete your data (by deleting individual disputes in the app, or
+              by contacting us to erase everything)
+            </li>
+            <li>Ask what data we hold and how it is processed</li>
             <li>Contact us with any privacy concerns</li>
-            <li>Request information about our data practices</li>
           </ul>
 
           <h2>Changes to This Privacy Policy</h2>
@@ -195,8 +262,8 @@
 
           <h2>Contact Us</h2>
           <p>
-            If you have any questions about this Privacy Policy, please contact
-            us:
+            If you have any questions about this Privacy Policy or want your
+            data deleted, please contact us:
           </p>
           <ul>
             <li>Email: privacy@argueresolver.app</li>
