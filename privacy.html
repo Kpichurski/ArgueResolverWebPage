@@ -72,8 +72,9 @@
           <h3>Personal Information:</h3>
           <p>
             ArgueResolver has no sign-up and no user accounts. We never ask for
-            or collect your name, email address, phone number, contacts,
-            photos, or precise location.
+            or collect your email address, phone number, contacts, photos, or
+            precise location. We do not ask who you are, but the app lets you
+            enter names for the speakers in a recording. This is optional.
           </p>
 
           <h3>Device Identifier:</h3>
@@ -90,10 +91,11 @@
           <p>
             When you record or import a conversation, the audio file is uploaded
             to our server so it can be transcribed and analyzed. The resulting
-            transcript, the AI analysis, and any messages you send to the in-app
-            AI chat are stored in our database so your past disputes remain
-            available in the app. This content may include personal details if
-            you or the other person mention them while speaking.
+            transcript, the speaker names you enter, the AI analysis, and any
+            messages you send to the in-app AI chat are stored in our database
+            so your past disputes remain available in the app. This content may
+            include personal details if you or the other person mention them
+            while speaking.
           </p>
 
           <h3>Usage and Diagnostics:</h3>
@@ -122,16 +124,19 @@
             <li>
               A <strong>large language model provider</strong> (currently
               <strong>OpenAI</strong>, United States) receives the
-              <strong>text transcript</strong> of that recording and any message
-              you type into the AI chat, and returns the analysis, summary, and
-              suggested resolution steps.
+              <strong>text transcript</strong> of that recording, the
+              <strong>speaker names</strong> you enter, and any message you type
+              into the AI chat, and returns the analysis, summary, and suggested
+              resolution steps.
             </li>
           </ul>
           <p>
-            No name, email address, phone number, account identifier, or
-            advertising identifier is attached to what we send them. Both
-            providers process this content as our processors under their API
-            terms, which do not permit using API content to train their models.
+            We attach no email address, phone number, account identifier, or
+            advertising identifier to what we send them. A name is included
+            only if someone says it in the recording, or if you enter it for a
+            speaker or type it in the AI chat. Both providers process this
+            content as our processors under their API terms, which do not permit
+            using API content to train their models.
           </p>
 
           <h2>Your Consent Before Anything Is Sent</h2>
@@ -180,8 +185,8 @@
           <ul>
             <li>
               <strong>Our own server and database</strong> (hosted in the EU) —
-              stores your transcripts, analyses, chat history, device
-              identifier, and notification token.
+              stores your transcripts, the speaker names you enter, analyses,
+              chat history, device identifier, and notification token.
             </li>
             <li>
               <strong>PostHog</strong> (EU) — product analytics and crash
@@ -213,7 +218,8 @@
             </li>
             <li>
               <strong>Apple Push Notification service</strong> (via Expo) —
-              delivers the notification telling you an analysis is ready.
+              delivers the notification telling you an analysis is ready. Its
+              text can include a speaker name you entered.
             </li>
           </ul>
 
@@ -226,8 +232,8 @@
             </li>
             <li>We never use your recordings to train AI models.</li>
             <li>
-              We never collect your name, email, phone number, contacts,
-              photos, or precise location.
+              We never collect your email, phone number, contacts, photos, or
+              precise location.
             </li>
           </ul>
 
@@ -264,7 +270,7 @@
             Your disputes remain available until you delete them.
             <strong>
               Deleting a dispute in the app deletes its recording, transcript,
-              analysis, and chat history from our server.
+              speaker names, analysis, and chat history from our server.
             </strong>
             Deleting the app removes the local copies stored on your device. If
             you would like everything associated with your device identifier
