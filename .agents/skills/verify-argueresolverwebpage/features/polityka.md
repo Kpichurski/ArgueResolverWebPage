@@ -9,7 +9,7 @@ Przeszło na żywo: 2026-12-30, wszystkie bloki.
 - `p-sekcje` 16 sekcji w stałej kolejności, od „Introduction” do „Contact Us”.
 - `p-data` data ostatniej zmiany pod tytułem.
 - `p-tiktok` TikTok na iPhonie i iPadzie od wersji 1.0.10 tylko po zgodzie na śledzenie, a po odmowie nic.
-- `p-android` osobne zdanie o Androidzie i starszych wersjach iOS, gdzie TikTok dostaje dane bez pytania.
+- `p-android` starsze wersje iOS wysyłają dane do TikToka bez pytania, a Android nie wysyła mu nic.
 - `p-revenuecat` RevenueCat dostaje identyfikatory urządzenia i adres IP.
 - `p-powrot` „Back to ArgueResolver” i „Terms of Service” prowadzą na właściwe strony.
 - `p-krotki` adres bez `.html` też działa.
@@ -32,7 +32,8 @@ Treść (`p-sekcje`, `p-data`, `p-tiktok`, `p-android`, `p-revenuecat`):
 .agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "Last updated: December 30, 2026" --exact --in "css=.last-updated"
 .agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "starting with app version 1.0.10, TikTok receives data only if you allow tracking when asked" --in "css=.privacy-body li"
 .agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "If you decline, the app sends nothing to TikTok, and no feature is limited." --in "css=.privacy-body li"
-.agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "On Android, and in earlier iPhone and iPad versions that include TikTok, it receives this kind of data whenever the app is used" --in "css=.privacy-body li"
+.agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "Earlier iPhone and iPad versions that include TikTok send this kind of data whenever the app is used" --in "css=.privacy-body li"
+.agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "The Android app sends no data to TikTok." --in "css=.privacy-body li"
 .agents/skills/verify-argueresolverwebpage/scripts/verify.mjs see "On iPhone and iPad it also receives other device identifiers and your IP address" --in "css=.privacy-body li"
 .agents/skills/verify-argueresolverwebpage/scripts/verify.mjs wait "([...document.querySelectorAll('.privacy-body li')].find((l) => l.innerText.startsWith('RevenueCat')).scrollIntoView({ behavior: 'instant', block: 'start' }), scrollBy({ top: -90, behavior: 'instant' }), true)"
 .agents/skills/verify-argueresolverwebpage/scripts/verify.mjs shot polityka-tiktok-telefon
@@ -58,4 +59,4 @@ Przejścia (`p-powrot`, `p-krotki`):
 
 - Zielony przepis znaczy, że zdania są na stronie, a nie że są prawdziwe. Po zmianie w aplikacji (nowa usługa, nowe dane) porównaj politykę z jej kodem.
 - Zmiana treści wymaga nowej daty w `privacy.html` i w tym przepisie.
-- Gdy Android zacznie pytać o zgodę, zdanie `p-android` przestaje być prawdziwe i trzeba je zmienić razem z wydaniem.
+- Zdanie o Androidzie jest prawdziwe, dopóki SDK TikToka nie dostanie tam własnego App ID. Do wersji 1.0.13 apka podawała mu numer z App Store, a SDK wymaga nazwy pakietu i bez niej samo się wyłącza. Włączenie TikToka na Androidzie wymaga zmiany tego zdania w tym samym wydaniu.
